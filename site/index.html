@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Redeemer's University Convocation Poster Generator</title>
+<meta name="description" content="Create your Redeemer's University convocation poster and download it as a PNG.">
+<link rel="icon" href="assets/run-crest.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tinos:wght@400;700&family=Montserrat:wght@700&family=Playfair+Display:wght@500&family=Mrs+Saint+Delafield&family=Herr+Von+Muellerhoff&family=Mr+De+Haviland&family=Monsieur+La+Doulaise&family=Sacramento&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="w">
+  <h1>Convocation poster generator</h1>
+  <div class="g">
+    <div class="pv">
+      <canvas id="c" role="img" aria-label="Live preview of your convocation poster"></canvas>
+    </div>
+    <form class="ct" id="form" novalidate>
+      <div class="r up">
+        <label>Your photo<input type="file" id="ph" accept="image/*"></label>
+        <label>Crest (built in, upload to replace)<input type="file" id="lg" accept="image/*"></label>
+      </div>
+      <p class="er" id="er" role="alert" hidden></p>
+      <label>Full name<input id="nm" value="Surname Firstname Middlename" autocomplete="off"></label>
+      <label>Course<input id="co" value="Computer Science" autocomplete="off"></label>
+      <div class="r">
+        <label>Class of<input id="yr" value="2026" inputmode="numeric"></label>
+        <label>Convocation number<input id="cv" value="18th"></label>
+      </div>
+      <div class="r3">
+        <label>Zoom<input type="range" id="zm" min="100" max="300" step="any" value="100"></label>
+        <label>Left / right<input type="range" id="ox" min="-50" max="50" step="any" value="0"></label>
+        <label>Up / down<input type="range" id="oy" min="-50" max="50" step="any" value="0"></label>
+      </div>
+      <label>Signature style (Vice-Chancellor)
+        <select id="sig">
+          <option>Mrs Saint Delafield</option>
+          <option>Mr De Haviland</option>
+          <option>Herr Von Muellerhoff</option>
+          <option>Monsieur La Doulaise</option>
+          <option>Sacramento</option>
+        </select>
+      </label>
+      <button type="button" id="dl"><span class="spin" aria-hidden="true"></span><span id="dlt">Download PNG</span></button>
+      <p class="ok" id="ok" role="status" hidden></p>
+      <p class="n" id="st" aria-live="polite">Drag the photo to move it, pinch or scroll to zoom. The Vice-Chancellor’s name is fixed.</p>
+    </form>
+  </div>
+</main>
+<footer class="ft">Built by <strong>RBJ</strong></footer>
+<script src="app.js"></script>
+</body>
+</html>
